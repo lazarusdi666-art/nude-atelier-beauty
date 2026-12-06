@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>NUDE.ATELIER — Студия маникюра и бровей</title>
+  <meta name="description" content="Чистый маникюр, тонкое покрытие без отслоек и живые брови. Личная запись с мастером без спешки и конвейера." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ВЕРХНЯЯ НАВИГАЦИЯ -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-logo">
+        <span class="brand-name">NUDE.ATELIER</span>
+        <span class="brand-sub">nails &amp; brows studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Разделы">
+        <a href="#portfolio">Работы</a>
+        <a href="#price">Прайс</a>
+        <a href="#care">Мастер и забота</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#location">Как дойти</a>
+      </nav>
+
+      <a href="#booking" class="topbar-cta">Узнать окошки ✨</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span>Есть окошки на эту неделю • Центр</span>
+          </div>
+
+          <h1 class="hero-title">
+            Тонкий <em>нюд</em>, живые брови и 2 часа тишины для себя
+          </h1>
+
+          <p class="hero-desc">
+            Маникюр, который держится 3–4 недели без сколов и «плюшек» на торцах, и брови без чёрной краски.
+            Запись ведёт сам мастер — сразу закладываем нужное время под ваши руки и дизайн.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn-primary">Подобрать окошко ✨</a>
+            <a href="#portfolio" class="btn-secondary">Смотреть работы</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-icon">🛡</span>
+              <span class="trust-label">Стерильно на 100%</span>
+              <span class="trust-sub">Крафт-пакет при вас</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">⏳</span>
+              <span class="trust-label">Носка 3–4 недели</span>
+              <span class="trust-sub">Гарантия 7 дней</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">☕</span>
+              <span class="trust-label">Уют без спешки</span>
+              <span class="trust-sub">Раф, чай и сериал</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <img src="assets/hero-studio.jpg" alt="Интерьер студии маникюра и бровей NUDE.ATELIER" />
+            <div class="hero-float-card">
+              <div class="float-card-left">
+                <strong>Алина • основательница</strong>
+                <span>Уютная студия на 2 кресла</span>
+              </div>
+              <div class="float-rating">★ 5.0 (140+ отзывов)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ПОРТФОЛИО «ВЫБЕРИ СВОЙ ВАЙБ» -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Портфолио работ</span>
+          <h2 class="section-title">Выбери свой <em>вайб</em> — повторим на твоих</h2>
+          <p class="section-subtitle">
+            Нажми «Хочу так же» под любым фото, и этот референс сразу прикрепится к твоей заявке.
+          </p>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Фильтр работ">
+          <button class="filter-pill active" data-filter="all">Все работы</button>
+          <button class="filter-pill" data-filter="nude">Нюд и база</button>
+          <button class="filter-pill" data-filter="design">Френч и дизайн</button>
+          <button class="filter-pill" data-filter="brows">Брови и лами</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Карточка 1 -->
+          <article class="work-card" data-category="nude">
+            <div class="work-img-box">
+              <img src="assets/nails-nude.jpg" alt="Молочный нюд с глянцевым топом" />
+              <span class="work-time-tag">⏱ ~ 1 ч 45 мин</span>
+            </div>
+            <div class="work-body">
+              <div>
+                <h3 class="work-title">Молочный шёлк</h3>
+                <p class="work-desc">Укрепление жёстким гелем + полупрозрачный молочный оттенок. Тонко у кутикулы.</p>
+              </div>
+              <div class="work-footer">
+                <span class="work-price">2 300 ₽</span>
+                <button class="btn-want" data-style="Молочный шёлк (нюд + укрепление)" data-service="Маникюр + укрепление и цвет">
+                  Хочу так же
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="work-card" data-category="design">
+            <div class="work-img-box">
+              <img src="assets/nails-french.jpg" alt="Тонкий микро-френч с жемчужным отливом" />
+              <span class="work-time-tag">⏱ ~ 2 ч 15 мин</span>
+            </div>
+            <div class="work-body">
+              <div>
+                <h3 class="work-title">Микро-френч &amp; жемчуг</h3>
+                <p class="work-desc">Изящная тонкая улыбка на мягком миндале с деликатной втиркой «глазированный пончик».</p>
+              </div>
+              <div class="work-footer">
+                <span class="work-price">2 700 ₽</span>
+                <button class="btn-want" data-style="Микро-френч с жемчужной втиркой" data-service="Френч / нежный дизайн">
+                  Хочу так же
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="work-card" data-category="design">
+            <div class="work-img-box">
+              <img src="assets/nails-aura.jpg" alt="Нежный дизайн аура на коротком квадрате" />
+              <span class="work-time-tag">⏱ ~ 2 ч</span>
+            </div>
+            <div class="work-body">
+              <div>
+                <h3 class="work-title">Румяна &amp; Аура</h3>
+                <p class="work-desc">Чёткий тонкий квадрат, мягкий переход в оттенке пыльной розы и лёгкий шиммер.</p>
+              </div>
+              <div class="work-footer">
+                <span class="work-price">2 600 ₽</span>
+                <button class="btn-want" data-style="Эффект Аура / румяна на квадрате" data-service="Френч / нежный дизайн">
+                  Хочу так же
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 4 -->
+          <article class="work-card" data-category="brows">
+            <div class="work-img-box">
+              <img src="assets/brows-lami.jpg" alt="Воздушное ламинирование и архитектура бровей" />
+              <span class="work-time-tag">⏱ ~ 1 ч</span>
+            </div>
+            <div class="work-body">
+              <div>
+                <h3 class="work-title">Живые пушистые брови</h3>
+                <p class="work-desc">Бережное ламинирование + ботокс + прореживание без «прилизанного» эффекта.</p>
+              </div>
+              <div class="work-footer">
+                <span class="work-price">1 900 ₽</span>
+                <button class="btn-want" data-style="Воздушное ламинирование + коррекция бровей" data-service="Комплекс для бровей (лами + коррекция)">
+                  Хочу так же
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ЧЕСТНЫЙ ПРАЙС -->
+    <section id="price" class="section">
+      <div class="container">
+        <div class="price-section">
+          <div class="section-header">
+            <span class="eyebrow">Прайс без звёздочек</span>
+            <h2 class="section-title">Цены <em>«всё включено»</em></h2>
+            <p class="section-subtitle">
+              Снятие предыдущего покрытия, комби-маникюр и базовое укрепление уже в цене — никаких сюрпризов на кассе.
+            </p>
+          </div>
+
+          <div class="price-tabs" role="tablist">
+            <button class="price-tab active" data-price-tab="nails">Ногти</button>
+            <button class="price-tab" data-price-tab="brows">Брови и ресницы</button>
+            <button class="price-tab" data-price-tab="combo">Комбо за 1 визит</button>
+          </div>
+
+          <!-- Таб: Ногти -->
+          <div id="price-nails" class="price-list active">
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">
+                  Маникюр + укрепление гелем + цвет
+                  <span class="price-badge">Хит</span>
+                </div>
+                <div class="price-value">2 300 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Входит: снятие, чистый маникюр, тонкое выравнивание, покрытие под кутикулу</span>
+                <span class="price-duration">⏱ 1.5 – 2 часа</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Френч, втирка, градиент «Аура»</div>
+                <div class="price-value">2 600 – 2 800 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Точная цена зависит от количества ноготков с дизайном и сложности</span>
+                <span class="price-duration">⏱ 2 – 2.5 часа</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Наращивание / исправление скрученных</div>
+                <div class="price-value">3 200 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Восстановление архитектуры, идеальные тонкие торцы на любую длину</span>
+                <span class="price-duration">⏱ 2.5 – 3 часа</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Гигиенический маникюр (без покрытия / лечебный блеск)</div>
+                <div class="price-value">1 400 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Бережная обработка кутикулы + японский глянцевый уход по желанию</span>
+                <span class="price-duration">⏱ ~ 1 час</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Таб: Брови -->
+          <div id="price-brows" class="price-list">
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Архитектура + окрашивание краской / хной</div>
+                <div class="price-value">1 300 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Подбираем мягкий оттенок под цвет волос и кожи, без тёмных квадратов</span>
+                <span class="price-duration">⏱ ~ 45 мин</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">
+                  Долговременная укладка (ламинирование) + коррекция
+                  <span class="price-badge">Эффект 6 нед</span>
+                </div>
+                <div class="price-value">1 900 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Итальянские составы + ботокс-уход, чтобы волоски оставались мягкими</span>
+                <span class="price-duration">⏱ ~ 1 час</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Ламинирование ресниц + окрашивание + уход</div>
+                <div class="price-value">2 100 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Красивый естественный изгиб без туши на 1.5 месяца</span>
+                <span class="price-duration">⏱ 1 ч 15 мин</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Таб: Комбо -->
+          <div id="price-combo" class="price-list">
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">
+                  Комбо «Идеальная база»: Ногти + Архитектура бровей
+                  <span class="price-badge">Выгода 400 ₽</span>
+                </div>
+                <div class="price-value">3 200 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Сделаем всё за один визит, чтобы не тратить два вечера в разъездах</span>
+                <span class="price-duration">⏱ 2.5 – 3 часа</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <div class="price-name">Комбо «Максимум»: Ногти + Ламинирование бровей</div>
+                <div class="price-value">3 800 ₽</div>
+              </div>
+              <div class="price-meta">
+                <span>Ухоженные руки + воздушные брови на целый месяц вперёд</span>
+                <span class="price-duration">⏱ ~ 3 часа</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-note-box">
+            <strong>Почему у нас нет «робота-записи» по жёстким слотам?</strong>
+            На нежных тонких ногтях маникюр занимает 1.5 часа, а если нужен ремонт, донаращивание или сложный дизайн — 2.5 часа.
+            Мы согласовываем время лично, чтобы никто не торопился, а следующий клиент не ждал под дверью.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. МАСТЕР, СТЕРИЛЬНОСТЬ И КОМФОРТ -->
+    <section id="care" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">О студии и подходе</span>
+          <h2 class="section-title">Спокойно, чисто и <em>по-человечески</em></h2>
+        </div>
+
+        <div class="care-grid">
+          <!-- Мастер -->
+          <article class="master-card">
+            <div class="master-photo">
+              <img src="assets/master-portrait.jpg" alt="Мастер Алина в студии" />
+            </div>
+            <div class="master-info">
+              <p class="master-quote">«Помню, какой чай вы любите и какая форма держится на ваших руках лучше всего»</p>
+              <p class="master-text">
+                Привет, я Алина. Работаю с ручками и бровями уже 5 лет. Не пилю до жжения, не навязываю стразы, если вы любите «голые» ногти, и всегда честно скажу, что лучше подойдёт именно вашей пластине.
+              </p>
+              <div class="vibe-chips">
+                <span class="vibe-chip">☕ Ванильный раф / матча</span>
+                <span class="vibe-chip">🎬 Можно со своим сериалом</span>
+                <span class="vibe-chip">🤫 Можно просто помолчать</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Стерильность -->
+          <article class="sterile-card">
+            <div class="sterile-banner">
+              <div class="sterile-badge-row">
+                <span class="sterile-pill">🛡 СанПиН 100%</span>
+                <span class="sterile-pill indicator">● Индикатор: СТЕРИЛЬНО</span>
+              </div>
+              <div class="sterile-banner-title">Крафт-пакет вскрывается строго при вас</div>
+              <p class="sterile-banner-sub">Инструмент проходит 3 этапа обработки после каждого гостя — никаких исключений.</p>
+            </div>
+            <div class="sterile-body">
+              <h3 class="work-title" style="font-size: 24px;">3 шага вашей безопасности</h3>
+              <div class="sterile-steps">
+                <div class="sterile-step">
+                  <span class="step-num">1</span>
+                  <div>
+                    <strong>УЗ-мойка + дезраствор</strong>
+                    <span>Инструмент очищается сразу после гостя в растворе Оптимакс.</span>
+                  </div>
+                </div>
+                <div class="sterile-step">
+                  <span class="step-num">2</span>
+                  <div>
+                    <strong>Сухожар 180 °C</strong>
+                    <span>В запечатанном крафт-пакете с индикатором (меняет цвет только при 100% стерилизации).</span>
+                  </div>
+                </div>
+                <div class="sterile-step">
+                  <span class="step-num">3</span>
+                  <div>
+                    <strong>Одноразовые расходники</strong>
+                    <span>Пилки, бафики, палочки и щёточки для бровей — новые для каждой гостьи, можете забрать с собой.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. УМНЫЙ КОНСТРУКТОР РУЧНОЙ ЗАПИСИ -->
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="booking-box">
+          <span class="eyebrow">Личная запись без календарей</span>
+          <h2 class="section-title">Подберём <em>идеальное окошко</em> за минуту</h2>
+          <div class="booking-explain">
+            💡 Отметьте детали ниже — сообщение соберётся само. Останется нажать кнопку и отправить его Алине (при желании прикрепите фото своих ручек).
+          </div>
+
+          <div class="booking-steps">
+            <!-- Шаг 1 -->
+            <div>
+              <div class="step-block-label">
+                <span class="step-dot">1</span> Что будем делать?
+              </div>
+              <div class="choice-grid" id="serviceChoices">
+                <button type="button" class="choice-chip selected" data-value="Маникюр + укрепление и цвет">Маникюр + укрепление</button>
+                <button type="button" class="choice-chip" data-value="Френч / нежный дизайн">Френч / дизайн</button>
+                <button type="button" class="choice-chip" data-value="Наращивание ногтей">Наращивание</button>
+                <button type="button" class="choice-chip" data-value="Комплекс для бровей (лами + коррекция)">Брови (лами / окрашивание)</button>
+                <button type="button" class="choice-chip" data-value="Комбо: Ногти + Брови за 1 визит">Комбо: Ногти + Брови</button>
+              </div>
+            </div>
+
+            <!-- Шаг 2 -->
+            <div>
+              <div class="step-block-label">
+                <span class="step-dot">2</span> Какое состояние сейчас? (чтобы рассчитать время)
+              </div>
+              <div class="choice-grid" id="conditionChoices">
+                <button type="button" class="choice-chip selected" data-value="Есть старое покрытие (нужно снятие)">Есть старое покрытие</button>
+                <button type="button" class="choice-chip" data-value="Свои чистые ногти/брови без покрытия">Свои чистые</button>
+                <button type="button" class="choice-chip" data-value="Есть покрытие + нужен ремонт 1–2 ногтей">Нужен ремонт 1–2 ногтей</button>
+              </div>
+            </div>
+
+            <!-- Шаг 3 -->
+            <div>
+              <div class="step-block-label">
+                <span class="step-dot">3</span> Когда вам удобнее прийти?
+              </div>
+              <div class="choice-grid" id="timeChoices">
+                <button type="button" class="choice-chip" data-value="Будни утро (10:00 – 13:00)">Будни утро</button>
+                <button type="button" class="choice-chip" data-value="Будни день (13:00 – 17:00)">Будни день</button>
+                <button type="button" class="choice-chip selected" data-value="Будни вечер (после 18:00)">Вечер после 18:00</button>
+                <button type="button" class="choice-chip" data-value="Выходные (суббота или воскресенье)">Выходные</button>
+                <button type="button" class="choice-chip" data-value="Ближайшее свободное окошко">Как можно скорее</button>
+              </div>
+            </div>
+
+            <!-- Шаг 4: Имя -->
+            <div>
+              <div class="step-block-label">
+                <span class="step-dot">4</span> Как к вам обращаться? (необязательно)
+              </div>
+              <input
+                type="text"
+                id="clientNameInput"
+                class="booking-input"
+                placeholder="Например, Ксения"
+                autocomplete="given-name"
+              />
+            </div>
+
+            <!-- Предпросмотр -->
+            <div class="message-preview">
+              <div class="preview-label">Готовое сообщение мастеру:</div>
+              <div class="preview-text" id="bookingPreviewText"></div>
+            </div>
+
+            <!-- Кнопки отправки -->
+            <div class="messenger-buttons">
+              <button type="button" id="sendTgBtn" class="btn-tg">
+                ✈ Отправить в Telegram
+              </button>
+              <button type="button" id="sendWaBtn" class="btn-wa">
+                💬 Отправить в WhatsApp
+              </button>
+              <button type="button" id="copyBookingBtn" class="btn-copy">
+                📋 Скопировать
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ЖИВЫЕ ОТЗЫВЫ -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Что говорят девочки</span>
+          <h2 class="section-title">Отзывы без фильтров</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-head">
+              <span class="review-author">Валерия, 27 лет</span>
+              <span class="review-tag">Нюд + укрепление</span>
+            </div>
+            <p class="review-text">
+              «Наконец-то тонкие ногти без горбов! Ношу уже четвёртую неделю — ни одной отслойки у кутикулы, хотя дома вечно мою посуду без перчаток. И кофе с лавандовым сиропом прямо в сердечко».
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <span class="review-author">Марина, 31 год</span>
+              <span class="review-tag">Брови + лами</span>
+            </div>
+            <p class="review-text">
+              «Очень боялась ламинирования, потому что однажды мне сожгли брови в другом месте. Здесь сделали максимально мягко, волоски живые и пушистые, цвет — один в один как мой родной».
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <span class="review-author">София, 24 года</span>
+              <span class="review-tag">Микро-френч</span>
+            </div>
+            <p class="review-text">
+              «Кайф, что не надо объясняться в ботах: списалась с Алиной, скинула фото своих сломанных ногтей, она сразу заложила 2.5 часа, всё починила и нарисовала идеальный тонкий френч».
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Важные мелочи</span>
+          <h2 class="section-title">Ответы на частые вопросы</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>А если я ещё не решила, какой цвет или дизайн хочу?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-a">
+              Вообще не переживайте! На месте у нас больше 80 оттенков нюда и спокойной базы — приложим палитру прямо к руке при дневном свете и выберем вместе.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Есть ли гарантия, если ноготь сколется?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-a">
+              Да, 7 дней полной гарантии: если в первую неделю что-то пойдёт не так — бесплатно и без очереди поправим в удобное время.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Можно прийти чуть раньше или с подружкой?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-a">
+              В студии есть мягкий диванчик, чай и зарядки для любых телефонов — если приедете на 10–15 минут раньше, спокойно отдохнёте с дороги.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Сколько стоят подарочные сертификаты?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-a">
+              Есть красивые бумажные сертификаты в конверте с сургучной печатью и электронные — на любую сумму от 1 500 ₽ или конкретную услугу.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ЛОКАЦИЯ -->
+    <section id="location" class="section">
+      <div class="container">
+        <div class="location-card">
+          <div>
+            <span class="eyebrow">Как нас найти</span>
+            <h2 class="section-title" style="font-size: 32px; margin-bottom: 18px;">Уютный кабинет в центре</h2>
+
+            <div class="loc-detail">
+              <span>📍</span>
+              <div>
+                <strong>ул. Светланская, 42, 2 этаж, каб. 204</strong>
+                <span>Вход со двора через арку справа от кофейни. Код домофона высылаем перед визитом.</span>
+              </div>
+            </div>
+
+            <div class="loc-detail">
+              <span>🚗</span>
+              <div>
+                <strong>Парковка и остановка</strong>
+                <span>Свободная парковка во дворе под шлагбаумом (откроем для гостей) и 3 минуты пешком от центральной площади.</span>
+              </div>
+            </div>
+
+            <div class="loc-detail">
+              <span>🕒</span>
+              <div>
+                <strong>График работы</strong>
+                <span>Ежедневно с 10:00 до 21:00 по предварительной записи.</span>
+              </div>
+            </div>
+
+            <div class="map-actions">
+              <button type="button" id="copyAddressBtn" class="btn-secondary">📋 Скопировать адрес</button>
+              <a href="#booking" class="btn-primary">Записаться на визит</a>
+            </div>
+          </div>
+
+          <div style="background: var(--bg-cream); border-radius: var(--radius-md); padding: 24px; text-align: center;">
+            <p style="font-family: var(--font-serif); font-size: 24px; font-weight: 600; margin-bottom: 8px;">
+              «Идеальный шаблон для вашей студии»
+            </p>
+            <p style="font-size: 13px; color: var(--text-soft); margin-bottom: 16px;">
+              Сюда вставляется виджет 2ГИС / Яндекс Карт, ссылка на ваш реальный Telegram / WhatsApp и ваши фото работ.
+            </p>
+            <span class="vibe-chip" style="background: #fff;">🚀 Готово к запуску за 1 день</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 NUDE.ATELIER • Демо-витрина для бьюти-студий с личной записью</p>
+  </footer>
+
+  <!-- ЛИПКАЯ КНОПКА НА МОБИЛЬНЫХ -->
+  <div class="mobile-sticky-bar">
+    <a href="#booking" class="mobile-sticky-btn">
+      <span>✨ Подобрать окошко с мастером</span>
+      <span>1 мин</span>
+    </a>
+  </div>
+
+  <!-- УВЕДОМЛЕНИЕ -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
